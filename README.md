@@ -13,7 +13,7 @@
   <a href="https://github.com/learnbydoing1?tab=followers"><img src="https://img.shields.io/github/followers/learnbydoing1?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers"/></a>
 </p>
 
-<p align="center"><strong>Product manager in the AI era, I spec, prototype & ship it.</strong><br/>
+<p align="center"><strong>Product manager in the AI era, I spec, prototype & ship.</strong><br/>
 <sub>Ride-hailing · Marketplaces · internal tools · AI-powered products · bilingual product surfaces (EN/AR)</sub></p>
 
 ---
