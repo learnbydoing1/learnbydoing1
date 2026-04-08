@@ -1,4 +1,3 @@
-# Muhammad Waqar Majeed
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/learnbydoing1/learnbydoing1/main/assets/header.svg" width="100%" alt="Banner — Product, AI, Operations, Ship"/>
@@ -14,24 +13,24 @@
   <a href="https://github.com/learnbydoing1?tab=followers"><img src="https://img.shields.io/github/followers/learnbydoing1?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers"/></a>
 </p>
 
-<p align="center"><strong>Product manager in the AI era — I spec it, prototype it, ship it.</strong><br/>
-<sub>Ride-hailing operations · internal tools · AI-powered products · bilingual product surfaces (EN/AR)</sub></p>
+<p align="center"><strong>Product manager in the AI era, I spec, prototype & ship it.</strong><br/>
+<sub>Ride-hailing · Marketplaces · internal tools · AI-powered products · bilingual product surfaces (EN/AR)</sub></p>
 
 ---
 
-> *The best product managers in the AI era don’t delegate curiosity — they ship the prototype.*
+> *The best product managers in the AI era don’t delegate curiosity, they ship the prototype.*
 
 ### The short version
 
-I don’t stop at decks and PRDs. I work where **product strategy**, **operations**, and **hands-on building** meet: shipping tools that teams actually use — from AI-assisted QA and route-quality systems to consumer-facing experiments. This profile is my **builder’s proof** alongside the narrative on [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-majeed/).
+I don’t stop at decks and PRDs. I work where **product strategy**, **stakeholder management**, and **hands-on building** meet: shipping tools that teams actually use, from AI-assisted QA and route-quality systems to consumer-facing experiments. This profile is my **builder’s proof** alongside the narrative on [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-majeed/).
 
 ### What “AI Product Builder” means here
 
 | Lens | How it shows up |
 |------|-----------------|
 | **Product** | Problem framing, scope, trade-offs, and outcomes — not feature lists. |
-| **AI** | Gemini and LLM workflows where they reduce manual work and scale judgment — safely and measurably. |
-| **Engineering** | TypeScript/React, Java/Spring Boot, Supabase, automation — enough to ship and iterate without a handoff queue. |
+| **AI** | Gemini and LLM workflows where they reduce manual work and scale judgment; safely and measurably. |
+| **Engineering** | TypeScript/React, Java/Spring Boot, Supabase, automation, enough to ship and iterate without a handoff queue. |
 
 ### How I work
 
