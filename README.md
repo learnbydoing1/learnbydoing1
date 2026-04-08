@@ -26,4 +26,4 @@ I work in ride-hailing operations and build AI-powered tools that solve real pro
 
 **Tech I work with:** TypeScript, React, Java/Spring Boot, Gemini/LLMs, Supabase, Playwright, Tailwind
 
-[LinkedIn →](https://linkedin.com/in/waqar-m2)
+[LinkedIn →](https://www.linkedin.com/in/muhammad-waqar-majeed/)
