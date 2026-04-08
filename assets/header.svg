@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Profile banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070712"/>
+      <stop offset="45%" stop-color="#12102a"/>
+      <stop offset="100%" stop-color="#0b1224"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <circle cx="980" cy="90" r="140" fill="url(#glow)" opacity="0.18" filter="url(#blur)"/>
+  <circle cx="220" cy="260" r="110" fill="#22d3ee" opacity="0.12" filter="url(#blur)"/>
+  <path d="M0 280 Q300 200 600 260 T1200 220 L1200 360 L0 360 Z" fill="url(#glow)" opacity="0.08"/>
+  <text x="60" y="200" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-0.04em">Muhammad Waqar Majeed</text>
+  <text x="60" y="248" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" fill="#94a3b8" letter-spacing="0.02em">Product &#183; AI &#183; Operations &#183; Ship</text>
+  <rect x="60" y="268" width="220" height="4" rx="2" fill="url(#glow)" opacity="0.95"/>
+  <text x="1140" y="320" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#64748b">learnbydoing1 &#183; GitHub</text>
+</svg>
