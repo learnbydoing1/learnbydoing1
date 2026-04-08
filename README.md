@@ -1,8 +1,8 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/learnbydoing1/learnbydoing1/main/assets/header.svg" width="100%" alt="Muhammad Waqar Majeed — Product · AI · Operations"/>
-</div>
+# Muhammad Waqar Majeed
 
-<br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/learnbydoing1/learnbydoing1/main/assets/header.svg" width="100%" alt="Banner — Product, AI, Operations, Ship"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-waqar-majeed/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Waqar%20Majeed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -14,10 +14,8 @@
   <a href="https://github.com/learnbydoing1?tab=followers"><img src="https://img.shields.io/github/followers/learnbydoing1?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers"/></a>
 </p>
 
-<p align="center">
-  <strong>Product manager in the AI era — I spec it, prototype it, ship it.</strong><br/>
-  <sub>Ride-hailing operations · internal tools · AI-powered products · bilingual product surfaces (EN/AR)</sub>
-</p>
+<p align="center"><strong>Product manager in the AI era — I spec it, prototype it, ship it.</strong><br/>
+<sub>Ride-hailing operations · internal tools · AI-powered products · bilingual product surfaces (EN/AR)</sub></p>
 
 ---
 
@@ -27,8 +25,7 @@
 
 I don’t stop at decks and PRDs. I work where **product strategy**, **operations**, and **hands-on building** meet: shipping tools that teams actually use — from AI-assisted QA and route-quality systems to consumer-facing experiments. This profile is my **builder’s proof** alongside the narrative on [LinkedIn](https://www.linkedin.com/in/muhammad-waqar-majeed/).
 
-<details>
-<summary><strong>What “AI Product Builder” means here</strong></summary>
+### What “AI Product Builder” means here
 
 | Lens | How it shows up |
 |------|-----------------|
@@ -36,52 +33,23 @@ I don’t stop at decks and PRDs. I work where **product strategy**, **operation
 | **AI** | Gemini and LLM workflows where they reduce manual work and scale judgment — safely and measurably. |
 | **Engineering** | TypeScript/React, Java/Spring Boot, Supabase, automation — enough to ship and iterate without a handoff queue. |
 
-</details>
-
----
-
 ### How I work
 
-```mermaid
-flowchart LR
-  A[Problem / signal] --> B[PRD & constraints]
-  B --> C[Prototype]
-  C --> D[Ship & measure]
-  D --> A
-```
-
----
+`Problem / signal → PRD & constraints → Prototype → Ship & measure →` *(loop)*
 
 ### Featured repos
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**AI-powered**
-
-| | |
+| AI-powered | |
 |:--|:--|
 | [**autoqa**](https://github.com/learnbydoing1/autoqa) | Automated ticket QA — rubric-based scoring, analytics, bilingual UI. |
 | [**macro-ai**](https://github.com/learnbydoing1/macro-ai) | Nutrition from natural language + voice; daily & monthly insights. |
 | [**autograde**](https://github.com/learnbydoing1/autograde) | Photo of an answer sheet → per-question grading & feedback. |
 
-</td>
-<td width="50%" valign="top">
-
-**Product engineering**
-
-| | |
+| Product engineering | |
 |:--|:--|
 | [**route-quality-engine**](https://github.com/learnbydoing1/route-quality-engine) | Planned vs actual GPS — trust scores, billing fairness, 180 tests. |
 | [**driver-plans**](https://github.com/learnbydoing1/driver-plans) | Subscription UX for drivers — AR/EN, RTL, zero-commission story. |
 | [**slot-scout**](https://github.com/learnbydoing1/slot-scout) | Headless monitoring + alerts when slots open. |
-
-</td>
-</tr>
-</table>
-
----
 
 ### Stack I ship with
 
@@ -107,3 +75,5 @@ flowchart LR
   <sub>Building in public — curated for clarity, not noise.</sub><br/>
   <a href="https://www.linkedin.com/in/muhammad-waqar-majeed/"><strong>Connect on LinkedIn →</strong></a>
 </p>
+
+<!-- github-profile-readme: repo learnbydoing1/learnbydoing1 must stay public; README.md on default branch -->
